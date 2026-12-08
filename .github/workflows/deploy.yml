@@ -22,10 +22,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          # Yerel geliştirme ortamıyla aynı sürüm (npm 11); kilit dosyası bununla üretiliyor.
           node-version: 25
           cache: npm
-      - run: npm ci
+      # npm ci yerine npm install: kilit dosyası Mac'te üretildiği için yalnızca
+      # Linux'ta gereken isteğe bağlı paketler (@emnapi/*) içinde yer almıyor.
+      - run: npm install --no-audit --no-fund
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
