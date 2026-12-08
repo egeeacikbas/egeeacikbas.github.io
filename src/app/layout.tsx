@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Libre_Caslon_Display, Newsreader } from "next/font/google";
+import Script from "next/script";
 import { content } from "@/lib/data";
 import "./globals.css";
 
@@ -104,7 +105,19 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${text.variable} ${display.variable}`}
     >
-      <body className="min-h-dvh font-sans antialiased">{children}</body>
+      <body className="min-h-dvh font-sans antialiased">
+        {children}
+        {/* Cloudflare Web Analytics: çerezsiz ziyaretçi istatistikleri */}
+        {site.cloudflareAnalyticsToken ? (
+          <Script
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({
+              token: site.cloudflareAnalyticsToken,
+            })}
+            strategy="afterInteractive"
+          />
+        ) : null}
+      </body>
     </html>
   );
 }

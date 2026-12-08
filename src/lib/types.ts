@@ -39,6 +39,12 @@ export interface SiteConfig {
    * "sunset" (sakin denizde gün batımı), "sunset2" (dalgalı denize batan güneş, Sozopol).
    */
   background: "paper" | "waves" | "sunset" | "sunset2";
+  /**
+   * Cloudflare Web Analytics site token'ı (Cloudflare panelinde Web Analytics →
+   * site → "Manage site" altında, kod parçasındaki "token" değeri).
+   * Boş bırakılırsa analitik kodu siteye eklenmez.
+   */
+  cloudflareAnalyticsToken: string;
 }
 
 export interface Profile {

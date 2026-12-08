@@ -19,6 +19,8 @@ export const content: Content = {
     // Arka plan: "paper" (fotoğrafsız vintage kâğıt), "waves" (kıyıya vuran dalga),
     // "sunset" (sakin denizde gün batımı) veya "sunset2" (dalgalı denize batan güneş)
     background: "paper",
+    // Cloudflare Web Analytics token'ı. Boşsa analitik kodu eklenmez.
+    cloudflareAnalyticsToken: "507adf571b7b4bf19d0f7651578099c4",
   },
 
   // ── Profil ─────────────────────────────────────────────────────────────
