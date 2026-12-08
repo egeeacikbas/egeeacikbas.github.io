@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Vintage kâğıt teması. Renkler RGB kanalları olarak tanımlanır (alpha
+ * desteği için). Eskimiş kâğıt zemin, koyu sepya mürekkep ve tek bir
+ * kahverengi vurgu (--accent).
+ */
+@layer base {
+  :root {
+    --background: 236 224 194; /* #ECE0C2 — eskimiş kâğıt */
+    --foreground: 20 13 6; /* #140D06 — neredeyse siyah sepya mürekkep */
+    --muted: 226 211 176; /* #E2D3B0 */
+    --muted-foreground: 64 46 28; /* #402E1C — ikincil mürekkep */
+    --card: 243 234 211; /* #F3EAD3 — açık kâğıt (form alanları) */
+    --border: 201 180 138; /* #C9B48A — kurşun kalem çizgisi */
+    --accent: 122 62 29; /* #7A3E1D — kahverengi */
+    --accent-foreground: 243 234 211;
+
+    color-scheme: light;
+  }
+
+  * {
+    border-color: rgb(var(--border));
+  }
+
+  html {
+    /* Temel yazı boyutu 18px: tüm rem tabanlı ölçüler orantılı büyür */
+    font-size: 112.5%;
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    /* Fotoğraf yüklenene kadar görünen kâğıt rengi */
+    background-color: rgb(var(--background));
+    color: rgb(var(--foreground));
+    font-variant-numeric: oldstyle-nums;
+    text-rendering: optimizeLegibility;
+    /* Fotoğraf üzerinde harflerin kenarını netleştiren çok ince açık hale */
+    text-shadow: 0 0 2px rgb(var(--background) / 0.9);
+  }
+
+  /* Klavye ile gezinmede görünür odak çerçevesi */
+  :focus-visible {
+    outline: 2px solid rgb(var(--accent));
+    outline-offset: 3px;
+    border-radius: 1px;
+  }
+
+  ::selection {
+    background-color: rgb(var(--accent) / 0.2);
+    color: rgb(var(--foreground));
+  }
+}
+
+@layer components {
+  /* Kırçıllı kâğıt: düz tek renk zemin üzerinde seyrek koyu benekler */
+  .paper-grain {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='s'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='1' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.30 0 0 0 0 0.19 0 0 0 0 0.08 0 0 0 -2.6 1.55'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='discrete' tableValues='0 0 0 0 0 0 0 0 0 0 0.35 0.6'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23s)'/%3E%3C/svg%3E");
+  }
+
+  /* Koyu iletişim bandı için açık renkli ince doku */
+  .paper-grain-dark {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.93 0 0 0 0 0.88 0 0 0 0 0.76 0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  /* Matbaa tarzı küçük büyük harf (bölüm başlıkları, menü) */
+  .small-caps {
+    font-variant-caps: all-small-caps;
+    letter-spacing: 0.08em;
+  }
+
+  .lining-nums {
+    font-variant-numeric: lining-nums;
+  }
+}
