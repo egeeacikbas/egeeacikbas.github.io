@@ -1,15 +1,16 @@
 import type { Metadata, Viewport } from "next";
-import { Libre_Caslon_Display, Libre_Caslon_Text } from "next/font/google";
+import { Libre_Caslon_Display, Newsreader } from "next/font/google";
 import { content } from "@/lib/data";
 import "./globals.css";
 
 // Fontlar next/font ile self-host edilir: harici istek yok, layout-shift yok.
 // latin-ext: Türkçe karakterler (ş, ğ, ı, İ) için gerekli.
-// Caslon: 18. yüzyıl matbaa harfi; metin ve başlıkta iki optik boyutu.
-const text = Libre_Caslon_Text({
+// Gövde metni: Newsreader (değişken ağırlık + optik boyut; ekranda ince ve net).
+// Başlıklar: Libre Caslon Display (18. yüzyıl matbaa harfi).
+const text = Newsreader({
   subsets: ["latin", "latin-ext"],
-  weight: ["400", "700"],
   style: ["normal", "italic"],
+  axes: ["opsz"],
   display: "swap",
   variable: "--font-text",
 });

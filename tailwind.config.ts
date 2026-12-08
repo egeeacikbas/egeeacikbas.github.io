@@ -16,7 +16,7 @@ const config: Config = {
         "accent-foreground": "rgb(var(--accent-foreground) / <alpha-value>)",
       },
       fontFamily: {
-        // Gövde metni (Caslon Text) ve başlıklar (Caslon Display).
+        // Gövde metni (Newsreader) ve başlıklar (Caslon Display).
         sans: ["var(--font-text)", "Georgia", "serif"],
         serif: ["var(--font-display)", "var(--font-text)", "Georgia", "serif"],
       },

@@ -51,8 +51,6 @@
     color: rgb(var(--foreground));
     font-variant-numeric: oldstyle-nums;
     text-rendering: optimizeLegibility;
-    /* Fotoğraf üzerinde harflerin kenarını netleştiren çok ince açık hale */
-    text-shadow: 0 0 2px rgb(var(--background) / 0.9);
   }
 
   /* Klavye ile gezinmede görünür odak çerçevesi */

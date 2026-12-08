@@ -51,7 +51,9 @@ export function Contact({ profile }: { profile: Profile }) {
           <li>
             © {year} {profile.name}
           </li>
-          <li>{lang === "tr" ? "Caslon ile dizilmiştir" : "Set in Caslon"}</li>
+          <li>{lang === "tr"
+              ? "Newsreader ve Caslon ile dizilmiştir"
+              : "Set in Newsreader and Caslon"}</li>
           <li>
             {lang === "tr"
               ? "Next.js ile geliştirilmiştir"
