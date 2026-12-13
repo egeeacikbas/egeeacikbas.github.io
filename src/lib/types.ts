@@ -62,6 +62,8 @@ export interface Profile {
   resumeUrl: string;
   /** Profil / avatar görselinin yolu. */
   avatar: string;
+  /** Fotoğraf yüklenene kadar gösterilecek küçük bulanık önizleme (data URL). */
+  avatarBlur?: string;
   socials: SocialLink[];
 }
 

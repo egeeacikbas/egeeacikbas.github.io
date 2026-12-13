@@ -25,6 +25,8 @@ export function Masthead({ profile }: { profile: Profile }) {
           width={176}
           height={176}
           priority
+          placeholder={profile.avatarBlur ? "blur" : "empty"}
+          blurDataURL={profile.avatarBlur}
           className="h-36 w-36 object-cover sepia-[0.35] sm:h-44 sm:w-44"
         />
       </figure>

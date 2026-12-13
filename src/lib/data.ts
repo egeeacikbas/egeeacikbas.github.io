@@ -40,7 +40,10 @@ export const content: Content = {
     },
     email: "egeacikbas@gmail.com",
     resumeUrl: "/cv.pdf",
-    avatar: "/avatar.jpg",
+    // 352×352 WebP (176 px kutunun 2x hali). Kaynak: public/avatar.jpg (640×640).
+    avatar: "/avatar.webp",
+    // Fotoğraf inene kadar gösterilen 12×12 bulanık önizleme (HTML'e gömülür).
+    avatarBlur: "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwAgCdASoMAAwAAsBMJQBOgMX17QWTEsP/AAD9AZ4C3B97p4/Safqch6DPHvDP5CLLedHhWTPUg+Z7HyIxKXeSiBLpSS+Yf5QLLE/nSOO/g7VXcCe/7iNsEpRH/X+OErxezUVl2sAAAA==",
     socials: [
       {
         label: { tr: "E-posta", en: "Email" },
