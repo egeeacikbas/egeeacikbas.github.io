@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0d9488"/>
-  <text x="50%" y="50%" dy="0.02em" text-anchor="middle" dominant-baseline="central"
-        font-family="'JetBrains Mono', ui-monospace, monospace" font-size="34" font-weight="700" fill="#ffffff">•</text>
+  <rect width="64" height="64" rx="14" fill="#7A3E1D"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#ECE0C2" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="32" y="43" text-anchor="middle"
+        font-family="'Libre Caslon Display', 'Didot', 'Bodoni 72', Georgia, 'Times New Roman', serif"
+        font-size="31" fill="#F3EAD3">EA</text>
 </svg>

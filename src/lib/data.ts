@@ -237,14 +237,15 @@ export const content: Content = {
     },
     {
       title: {
-        tr: "RAG Sistemi ve Knowledge Graph",
-        en: "RAG System and Knowledge Graph",
+        tr: "OpiKo — RAG Sistemi ve Knowledge Graph",
+        en: "OpiKo — RAG System and Knowledge Graph",
       },
       description: {
         tr: "Doküman içe aktarma hattı, anlamsal arama ve REST API bileşenlerinden oluşan modüler bir RAG (Retrieval-Augmented Generation) sistemidir. Veriler PostgreSQL, MongoDB ve Qdrant'tan oluşan üçlü bir depolama mimarisinde tutulmaktadır. Projenin bilgi grafiği (knowledge graph) bileşeni tarafımca tasarlanmış ve geliştirilmiştir.",
         en: "A modular RAG (Retrieval-Augmented Generation) system comprising a document ingestion pipeline, semantic search and a REST API, backed by a three-store architecture of PostgreSQL, MongoDB and Qdrant. I designed and developed the project's knowledge graph component.",
       },
       image: "/projects/project-3.svg",
+      repoUrl: "https://github.com/middleeastsoftware/OpiKo",
       tags: [],
     },
     {
